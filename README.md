@@ -29,9 +29,9 @@ Configure these server-only values in Vercel Production:
 GMAIL_USER=<temporary authenticated Gmail sender>
 GMAIL_APP_PASSWORD=<Google app password stored only in Vercel>
 CONTACT_TO_EMAIL=<temporary owner inbox>
-BUSINESS_NOTIFICATION_EMAILS=uhhomehealthllc@gmail.com,eyesdigitbusinesstudio@gmail.com
+BUSINESS_NOTIFICATION_EMAILS=owner@example.com,office@example.com
 ADMIN_EMAIL=<temporary owner inbox>
-ADMIN_EMAILS=uhhomehealthllc@gmail.com,eyesdigitbusinesstudio@gmail.com,mspixelpulse@gmail.com
+ADMIN_EMAILS=owner@example.com,office@example.com,developer@example.com
 ALLOWED_ORIGIN=https://uhhomehealth.com,https://www.uhhomehealth.com,https://admin.uhhomehealth.com
 SITE_URL=https://uhhomehealth.com
 ADMIN_ORIGIN=https://admin.uhhomehealth.com
